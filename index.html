@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreTech Innovations - Transforming Vision into Reality</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        /* Custom animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-2xl font-bold text-blue-600">CoreTech Innovations</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 transition-colors">Services</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-blue-600 transition-colors">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button">
+                        <i class="bi bi-list text-2xl text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden fixed inset-0 bg-white z-50">
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="#home" class="text-2xl font-medium text-gray-800">Home</a>
+            <a href="#about" class="text-2xl font-medium text-gray-800">About</a>
+            <a href="#services" class="text-2xl font-medium text-gray-800">Services</a>
+            <a href="#portfolio" class="text-2xl font-medium text-gray-800">Portfolio</a>
+            <a href="#contact" class="text-2xl font-medium text-gray-800">Contact</a>
+            <button class="close-menu absolute top-6 right-6">
+                <i class="bi bi-x text-3xl text-gray-700"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Home/Hero Section -->
+    <section id="home" class="pt-20 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in-up">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Transforming Vision into Reality</h1>
+                    <p class="text-xl mb-8 opacity-90">We deliver cutting-edge technology solutions that drive business growth and innovation.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                            Get Started
+                        </a>
+                        <a href="#services" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                            Our Services
+                        </a>
+                    </div>
+                </div>
+                <div class="animate-fade-in-up">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8c17e714-9394-4dff-b1dd-d5278c5433bf.png" alt="Modern technology workspace with developers collaborating on innovative projects at CoreTech Innovations" class="rounded-2xl shadow-2xl" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Highlights -->
+    <section class="bg-white section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Core Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Comprehensive technology solutions tailored to your business needs</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl hover-lift">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="bi bi-code-slash text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Custom Software Development</h3>
+                    <p class="text-gray-600">Tailored software solutions built to meet your specific business requirements and objectives.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover-lift">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="bi bi-phone text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Mobile App Development</h3>
+                    <p class="text-gray-600">Native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover-lift">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="bi bi-cloud text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Cloud Solutions</h3>
+                    <p class="text-gray-600">Scalable cloud infrastructure and services to support your business growth and digital transformation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-gray-50 section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="team.png" alt="CoreTech Innovations team collaborating in modern office environment with technology tools" class="rounded-2xl shadow-xl" />
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">About CoreTech Innovations</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        We are a leading technology solutions provider dedicated to helping businesses harness the power of digital transformation. 
+                        With years of experience and a team of skilled professionals, we deliver innovative solutions that drive growth and efficiency.
+                    </p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="bi bi-star-fill text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">Mission: To empower businesses through innovative technology solutions</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="bi bi-eye-fill text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">Vision: To be the leading digital transformation partner for businesses worldwide</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors inline-block">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+            <!-- Team Section -->
+            <div class="mt-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Team</h2>
+                    <p class="text-xl text-gray-600">Meet the experts behind CoreTech Innovations</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <img src="syfyan.png" alt="John Smith - CEO and Founder of CoreTech Innovations with business leadership expertise" class="w-48 h-48 rounded-full mx-auto mb-6 object-cover" />
+                        <h3 class="text-xl font-semibold mb-2">Sufyan Arain</h3>
+                        <p class="text-blue-600 mb-2">CEO & Founder</p>
+                        
+                    </div>
+                    <div class="text-center">
+                        <img src="shahazaib.png" alt="Sarah Johnson - CTO of CoreTech Innovations with technical architecture expertise" class="w-48 h-48 rounded-full mx-auto mb-6 object-cover" />
+                        <h3 class="text-xl font-semibold mb-2">Shahzaib Shaikh</h3>
+                        <p class="text-blue-600 mb-2">CEO & Co-Founder</p>
+ 
+                    </div>
+                    <div class="text-center">
+                        <img src="jawad.jpg" alt="Michael Chen - Lead Developer at CoreTech Innovations with full-stack development skills" class="w-48 h-48 rounded-full mx-auto mb-6 object-cover" />
+                        <h3 class="text-xl font-semibold mb-2">Jawad Kamboh</h3>
+                        <p class="text-blue-600 mb-2">CTO</p>
+                      
+                    </div>
+                    <div class="text-center">
+                        <img src="dua.jpg" alt="Emily Davis - UX/UI Designer at CoreTech Innovations creating intuitive user experiences" class="w-48 h-48 rounded-full mx-auto mb-6 object-cover" />
+                        <h3 class="text-xl font-semibold mb-2">Dua Mirani</h3>
+                        <p class="text-blue-600 mb-2">Lead Developer</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-white section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600">Comprehensive technology solutions for your business needs</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="bi bi-laptop text-xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Web Development</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Responsive and scalable web applications built with modern technologies and best practices.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Responsive Design</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> E-commerce Solutions</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Content Management Systems</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="bi bi-phone text-xl text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Mobile Development</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Native iOS and Android applications with cross-platform compatibility and optimal performance.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> iOS Development</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Android Development</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> React Native</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="bi bi-cloud text-xl text-purple-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Cloud Services</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Comprehensive cloud solutions including migration, management, and optimization services.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> AWS Solutions</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Azure Services</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Google Cloud Platform</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="bi bi-shield-check text-xl text-orange-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Cybersecurity</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Robust security solutions to protect your data and systems from threats and vulnerabilities.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Security Audits</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Penetration Testing</li>
+                        <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Security Monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="bg-gray-50 section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Portfolio</h2>
+                <p class="text-xl text-gray-600">Discover our successful projects and client success stories</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/60c6495c-e23b-4b2d-8907-45e1053e1e1c.png" alt="E-commerce platform project with modern shopping cart and payment integration" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-commerce Platform</h3>
+                        <p class="text-gray-600 mb-4">Custom-built online shopping platform with seamless payment integration.</p>
+                        <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">Web Development</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9dce625c-d112-4803-9417-f698797b4389.png" alt="Mobile banking application with secure transaction features and user-friendly interface" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Mobile Banking App</h3>
+                        <p class="text-gray-600 mb-4">Secure mobile banking application with advanced transaction features.</p>
+                        <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm">Mobile Development</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d72a3cb5-ab2e-45a4-9101-9a1459f0e033.png" alt="Enterprise cloud migration project showing data center infrastructure and cloud integration" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Cloud Migration</h3>
+                        <p class="text-gray-600 mb-4">Enterprise cloud infrastructure migration with zero downtime.</p>
+                        <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">Cloud Services</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/17ed227b-d6cf-4126-9efb-5d57f2283d6d.png" alt="Healthcare management system with patient records and appointment scheduling features" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Healthcare Management</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive healthcare management system for clinics and hospitals.</p>
+                        <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm">Software Development</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fc0b9077-f92a-4ce7-be1c-283380bf2363.png" alt="IoT smart home automation system with connected devices and mobile control interface" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">IoT Smart Home</h3>
+                        <p class="text-gray-600 mb-4">Intelligent home automation system with IoT integration.</p>
+                        <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm">IoT Solutions</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7f920708-e903-40e3-8e7f-e50114ae8901.png" alt="Financial analytics dashboard with real-time data visualization and reporting tools" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Financial Analytics</h3>
+                        <p class="text-gray-600 mb-4">Advanced financial data analysis and visualization platform.</p>
+                        <span class="bg-indigo-100 text-indigo-600 px-3 py-1 rounded-full text-sm">Data Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">Ready to start your next project? Let's talk!</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="bi bi-geo-alt text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Address</h4>
+                                <p class="text-gray-600">Nawabshah
+                                    <br>Latifabad , Hyderabad</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="bi bi-envelope text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Email</h4>
+                                <p class="text-gray-600">info@coretech.com
+                                      <br>
+                                                           hr@coretech.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="bi bi-phone text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Phone</h4>
+                                <p class="text-gray-600">+923091800187</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="font-semibold mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-400 hover:text-white transition-colors">
+                                <i class="bi bi-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-700 hover:text-white transition-colors">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-pink-600 hover:text-white transition-colors">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <form class="bg-gray-50 p-8 rounded-2xl">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Your name">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="your.email@example.com">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <input type="text" id="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="What's this about?">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CoreTech Innovations</h3>
+                    <p class="text-gray-400 mb-4">Transforming vision into reality through innovative technology solutions.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Web Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Mobile Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Cloud Solutions</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Cybersecurity</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">IT Consulting</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>Nawabshah
+                         <br>Latifabad , Hyderabad</p>
+                        <p>info@coretech.com
+<br?> hr@coretech.com </p>
+                        <p>tel:+923091800187</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2024 CoreTech Innovations. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const closeMenuButton = document.querySelector('.close-menu');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            
+            // Toggle mobile menu
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.remove('hidden');
+            });
+            
+            closeMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.add('hidden');
+            });
+            
+            // Close mobile menu when clicking links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+            
+            // Smooth scrolling
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80; // Adjust for fixed header
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Form submission
+            const contactForm = document.querySelector('form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Thank you for your message! We will get back to you soon.');
+                    contactForm.reset();
+                });
+            }
+            
+            // Add scroll animation
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in-up');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all sections
+            document.querySelectorAll('section > div > *').forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
+
